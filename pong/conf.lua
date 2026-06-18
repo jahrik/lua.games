@@ -1,7 +1,18 @@
 function love.conf(t)
-    t.title = "Pong"  -- The title of the window the game is in (string)
-    t.version = "11.4"    -- The LÖVE version this game was made for (string)
-    -- t.console = true      -- Attach a console (boolean, Windows only)
-    t.window.width = 1280 -- The window width (number)
-    t.window.height = 720 -- The window height (number)
+  t.title   = "Pong"
+  t.version = "11.5"
+
+  t.window.width     = 1280
+  t.window.height    = 720
+  t.window.vsync     = 1
+  t.window.resizable = false
+  t.window.minwidth  = 1280
+  t.window.minheight = 720
+
+  t.modules.joystick = false
+  t.modules.physics  = false
+  t.modules.sensor   = false
+  t.modules.thread   = false
+  t.modules.touch    = false
+  t.modules.video    = false
 end
